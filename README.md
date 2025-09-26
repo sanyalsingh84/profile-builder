@@ -5,6 +5,7 @@ A simple React + TypeScript app that lets you build your profile by uploading a 
 ---
 
 ## ✨ Features
+
 - Upload and preview profile picture
 - Enter and display your name
 - Pick background color with a color picker
@@ -14,6 +15,7 @@ A simple React + TypeScript app that lets you build your profile by uploading a 
 ---
 
 ## 🚀 Tech Stack
+
 - [React](https://reactjs.org/) (with Hooks)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
@@ -29,3 +31,4 @@ Clone the repository:
 ```bash
 git clone https://github.com/<your-username>/profile-builder.git
 cd profile-builder
+```
